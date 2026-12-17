@@ -33,6 +33,39 @@
     gap: 18px;
     margin-inline: auto;
 }
+.brand-mark-frame {
+    position: relative;
+    isolation: isolate;
+    display: inline-grid;
+    flex: none;
+    place-items: center;
+}
+.brand-mark-frame::before {
+    position: absolute;
+    z-index: 0;
+    inset: -3px -6px;
+    border: 1px solid color-mix(in srgb, var(--brand-orbit-accent, var(--gold, var(--brass, var(--accent, #c3a56e)))) 58%, transparent);
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+    transform: rotate(-28deg) scaleY(.68);
+    transition: transform .45s ease;
+}
+.brand-mark-frame::after {
+    position: absolute;
+    z-index: 2;
+    top: 3px;
+    right: 1px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--brand-orbit-accent, var(--gold, var(--brass, var(--accent, #c3a56e))));
+    box-shadow: 0 0 8px color-mix(in srgb, var(--brand-orbit-accent, var(--gold, var(--brass, var(--accent, #c3a56e)))) 70%, transparent);
+    content: "";
+    pointer-events: none;
+}
+.brand-mark-frame .brand-mark { position: relative; z-index: 1; display: block; }
+.brand:hover .brand-mark-frame::before { transform: rotate(-8deg) scaleY(.68); }
 .site-header .nav-links {
     display: flex;
     align-items: center;
@@ -143,6 +176,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .brand-mark-frame::before { transition: none; }
     .site-header .nav-links a,
     .site-header .cart-toggle,
     .site-header .menu-toggle { transition: none; }
