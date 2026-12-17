@@ -69,7 +69,7 @@
             gap: 11px;
             text-decoration: none;
         }
-        .brand-mark { width: 43px; height: 43px; flex: none; }
+        .brand-mark { width: 43px; height: 43px; flex: none; object-fit: contain; }
         .brand-name { font-family: var(--serif); font-size: 22px; letter-spacing: -.045em; }
         .brand-name span { color: var(--gold); }
         .nav-links { display: flex; align-items: center; gap: 34px; }
@@ -541,27 +541,7 @@
     <header class="site-header">
         <nav class="nav shell" aria-label="Main navigation">
             <a class="brand" href="#home" aria-label="GioEquinox home">
-                <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-label="Lunar eclipse logo">
-                    <defs>
-                        <linearGradient id="logo-sun" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0" stop-color="#f8d68e"/>
-                            <stop offset="1" stop-color="#d9864d"/>
-                        </linearGradient>
-                        <radialGradient id="logo-moon" cx="34%" cy="27%" r="80%">
-                            <stop offset="0" stop-color="#51434f"/>
-                            <stop offset=".65" stop-color="#29252d"/>
-                            <stop offset="1" stop-color="#17161b"/>
-                        </radialGradient>
-                    </defs>
-                    <circle cx="50" cy="53" r="36" fill="url(#logo-sun)"/>
-                    <circle cx="50" cy="43" r="35" fill="url(#logo-moon)"/>
-                    <path d="M20 39c7-21 25-32 44-27-8 2-12 9-17 11-7 3-10-2-16 4-4 4-4 9-11 12Z" fill="#746772" opacity=".42"/>
-                    <ellipse cx="36" cy="34" rx="5" ry="3.3" fill="#17161b" opacity=".56" transform="rotate(-24 36 34)"/>
-                    <ellipse cx="60" cy="25" rx="3.5" ry="2.3" fill="#16151a" opacity=".42" transform="rotate(18 60 25)"/>
-                    <ellipse cx="65" cy="45" rx="5.6" ry="3.8" fill="#17161b" opacity=".48" transform="rotate(-14 65 45)"/>
-                    <circle cx="36" cy="34" r="1.1" fill="#91808b" opacity=".45"/>
-                    <circle cx="65" cy="45" r="1.3" fill="#897986" opacity=".42"/>
-                </svg>
+                <img class="brand-mark" src="assets/images/equinox-mark.png" alt="Equinox emblem">
                 <span class="brand-name">Gio<span>Equinox</span></span>
             </a>
             <div class="nav-links" id="primary-links">
@@ -842,13 +822,7 @@
     <footer class="footer">
         <div class="footer-inner shell">
             <a class="brand" href="#home" aria-label="GioEquinox, back to top">
-                <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
-                    <circle cx="50" cy="53" r="36" fill="#d9864d"/>
-                    <circle cx="50" cy="43" r="35" fill="#29252d"/>
-                    <path d="M20 39c7-21 25-32 44-27-8 2-12 9-17 11-7 3-10-2-16 4-4 4-4 9-11 12Z" fill="#746772" opacity=".55"/>
-                    <ellipse cx="36" cy="34" rx="5" ry="3.3" fill="#17161b" opacity=".7"/>
-                    <ellipse cx="65" cy="45" rx="5.6" ry="3.8" fill="#17161b" opacity=".65"/>
-                </svg>
+                <img class="brand-mark" src="assets/images/equinox-mark.png" alt="">
                 <span class="brand-name">Gio<span>Equinox</span></span>
             </a>
             <span>© <span id="current-year"></span> GioEquinox. Find your own orbit.</span>

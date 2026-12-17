@@ -12,7 +12,7 @@
         a { color: var(--accent); }
         .shell { width: min(100% - 36px, 920px); margin: 0 auto; }
         .site-header .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-family: Georgia, "Times New Roman", serif; font-size: 21px; letter-spacing: -.04em; text-decoration: none; }
-        .site-header .brand-mark { width: 40px; height: 40px; flex: none; }
+        .site-header .brand-mark { width: 40px; height: 40px; flex: none; object-fit: contain; filter: brightness(0) invert(.9); }
         .site-header .brand-name span { color: var(--accent); }
         main { padding: 48px 0 72px; }
         .eyebrow { color: var(--accent); font: 11px/1.4 Arial, sans-serif; letter-spacing: .17em; text-transform: uppercase; }
@@ -61,11 +61,7 @@
     <header class="site-header">
         <nav class="nav shell" aria-label="Main navigation">
             <a class="brand" href="equinox.html" aria-label="GioEquinox home">
-                <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-label="Lunar eclipse logo">
-                    <circle cx="50" cy="53" r="36" fill="#d9864d"/>
-                    <circle cx="50" cy="43" r="35" fill="#29252d"/>
-                    <path d="M20 39c7-21 25-32 44-27-8 2-12 9-17 11-7 3-10-2-16 4-4 4-4 9-11 12Z" fill="#746772" opacity=".55"/>
-                </svg>
+                <img class="brand-mark" src="assets/images/equinox-mark.png" alt="Equinox emblem">
                 <span class="brand-name">Gio<span>Equinox</span></span>
             </a>
             <div class="nav-links" id="primary-links">

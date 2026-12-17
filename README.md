@@ -58,6 +58,10 @@ The owner allowlist is managed only in the Supabase SQL Editor; signing in alone
 
 The perfume and watch catalogues have a small product-matching demo that ranks the published catalogue using typed keywords and an optional K budget. A visitor can open a match or add it to the shared cart. It runs locally in the browser, makes no API requests, uses no provider key, and does not send visitors' messages or other data anywhere. It is a rule-based demo, not a generative AI model.
 
+## Brand artwork
+
+The transparent Equinox logo assets are based on the supplied `EQUINOX.jpeg`. `assets/images/equinox-mark.png` is used in page headers and footers; `assets/images/equinox-logo.png` retains the full emblem and gold wordmark for larger brand moments.
+
 ## Product photos and price references
 
 The catalogue displays retailer comparison prices, not confirmed GioEquinox selling prices. The listed USD amounts were checked on 17 November 2026 and converted at US$1 = K20.580374, rounded to the nearest kwacha. They exclude shipping, tax, and import duties; local prices, product authenticity, exact variants, and availability must be confirmed with GioEquinox. The Casio Walmart listing was out of stock when checked.
