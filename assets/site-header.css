@@ -15,6 +15,17 @@
 .site-ribbon-brand { color: #e8bd80; font-weight: 750; }
 .site-ribbon-divider { color: #d39a55; }
 .site-ribbon-location { color: #c9c0c5; letter-spacing: .1em; }
+body { isolation: isolate; }
+body::before {
+    position: fixed;
+    z-index: 1;
+    inset: 0;
+    background: url("images/equinox-mark.png") 100% 56% / min(52vw, 360px) auto no-repeat;
+    content: "";
+    filter: brightness(0) saturate(100%) invert(69%) sepia(31%) saturate(608%) hue-rotate(350deg) brightness(94%) contrast(90%);
+    opacity: .04;
+    pointer-events: none;
+}
 .site-header {
     position: sticky;
     z-index: 8;
@@ -39,6 +50,12 @@
     display: inline-grid;
     flex: none;
     place-items: center;
+    background-image:
+        radial-gradient(circle at 44% 18%, #fff8df 0 .9%, transparent 1.8%),
+        radial-gradient(circle at 44% 66%, #fff8df 0 .9%, transparent 1.8%),
+        radial-gradient(ellipse 10.7% 10.7% at 50% 26%, transparent 88%, rgb(255 246 217 / 82%) 90% 92%, var(--brand-orbit-accent, var(--gold, var(--brass, var(--accent, #c3a56e)))) 94% 97%, transparent 100%),
+        radial-gradient(ellipse 9.4% 9.4% at 50% 74%, transparent 88%, rgb(255 246 217 / 82%) 90% 92%, var(--brand-orbit-accent, var(--gold, var(--brass, var(--accent, #c3a56e)))) 94% 97%, transparent 100%);
+    filter: drop-shadow(0 0 1.5px color-mix(in srgb, var(--brand-orbit-accent, var(--gold, var(--brass, var(--accent, #c3a56e)))) 45%, transparent));
 }
 .brand-mark-frame::before {
     position: absolute;
@@ -170,6 +187,7 @@
 @media (max-width: 640px) {
     .site-ribbon { min-height: 31px; gap: 7px; padding: 6px 10px; font-size: 8px; letter-spacing: .11em; }
     .site-ribbon-location { display: none; }
+    body::before { background-position: center 56%; background-size: min(72vw, 280px) auto; opacity: .035; }
     .site-header .nav { width: min(100% - 32px, 1200px); min-height: 64px; }
     .site-header .brand-mark { width: 35px; height: 35px; }
     .site-header .brand-name { font-size: 18px; }
