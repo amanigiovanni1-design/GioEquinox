@@ -49,7 +49,7 @@
     content: "";
     pointer-events: none;
     transform: rotate(-28deg) scaleY(.68);
-    transition: transform .45s ease;
+    animation: brand-mark-orbit 18s linear infinite;
 }
 .brand-mark-frame::after {
     position: absolute;
@@ -65,7 +65,9 @@
     pointer-events: none;
 }
 .brand-mark-frame .brand-mark { position: relative; z-index: 1; display: block; }
-.brand:hover .brand-mark-frame::before { transform: rotate(-8deg) scaleY(.68); }
+@keyframes brand-mark-orbit {
+    to { transform: rotate(332deg) scaleY(.68); }
+}
 .site-header .nav-links {
     display: flex;
     align-items: center;
@@ -176,7 +178,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .brand-mark-frame::before { transition: none; }
+    .brand-mark-frame::before { animation: none; }
     .site-header .nav-links a,
     .site-header .cart-toggle,
     .site-header .menu-toggle { transition: none; }
